@@ -1,0 +1,20 @@
+//$: s("jingle").slow(10).speed(1).slice(8, "0").gain(0).room(2)
+
+//$: n("[1 0 2 3]/10").s("gm_celesta, bytebeat").gain(0.3)
+//  .jux(rev)
+//  .slice(8, "0 [1 0] 2 [4 2]")
+
+//$: s("[bd <hh oh> cp <hh oh>]*2").bank("tr808").gain(0.4)
+
+//$: note("c2 c3 c4 d2 g3").slow(8).s("z_sawtooth z_square").gain(.9)
+//  .cutoff("100 200 300 500 900")
+//  .jux(iter(8))
+
+//$: n("[[4 5] 7 <8 9> 10]*2").scale("c5:minor")
+//.s("sine gm_voice_oohs").gain("0.1 0.5 0.7 0.9 0.3").jux(iter(8))
+// .pianoroll()
+
+//$: s("tom_rim*2 jazz tom_stick:2 [east insect] <anvil agogo> vibraphone")
+//.palindrome()//.jux(rev).gain("2")
+
+//$: s("wt_digital wt_digital:2 ~ wt_vgame:2").jux(rev).room(2).fscope()
